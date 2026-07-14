@@ -1,0 +1,10 @@
+{
+  "name": "soni-pariya-public-school",
+  "version": "1.0.0",
+  "description": "Ultra-modern website for Soni Pariya Public School, Kannauj",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
